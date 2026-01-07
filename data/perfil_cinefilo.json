@@ -1,0 +1,9 @@
+{
+  "nome": "Guilherme",
+  "idade": 28,
+  "humor_atual": "Cansado, quer algo leve",
+  "plataformas_assinadas": ["Netflix", "HBO Max", "Prime Video"],
+  "generos_favoritos": ["Sci-Fi", "Suspense Psicológico", "Comédia Inteligente"],
+  "generos_odiados": ["Terror Slasher", "Musicais", "Comédia Romântica Clichê"],
+  "diretores_favoritos": ["Christopher Nolan", "Denis Villeneuve", "Bong Joon-ho"]
+}

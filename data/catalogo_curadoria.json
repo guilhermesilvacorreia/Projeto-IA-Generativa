@@ -1,0 +1,29 @@
+[
+  {
+    "titulo": "A Chegada",
+    "diretor": "Denis Villeneuve",
+    "genero": "Sci-Fi",
+    "vibe": "Filosófico e Emocionante",
+    "sinopse_curta": "Uma linguista tenta se comunicar com alienígenas antes de uma guerra global.",
+    "motivo_para_ver": "Se você gostou de Interestelar, vai amar a abordagem inteligente sobre tempo e linguagem.",
+    "plataforma": "Netflix"
+  },
+  {
+    "titulo": "Ruptura (Severance)",
+    "diretor": "Ben Stiller",
+    "genero": "Thriller Corporativo",
+    "vibe": "Tenso e Misterioso",
+    "sinopse_curta": "Funcionários têm suas memórias divididas cirurgicamente entre trabalho e vida pessoal.",
+    "motivo_para_ver": "Uma crítica social afiada com um mistério que te prende do início ao fim.",
+    "plataforma": "Apple TV+"
+  },
+  {
+    "titulo": "O Urso (The Bear)",
+    "diretor": "Christopher Storer",
+    "genero": "Drama/Comédia",
+    "vibe": "Caótico e Intenso",
+    "sinopse_curta": "Um chef renomado volta para administrar a lanchonete falida da família.",
+    "motivo_para_ver": "A série mais estressante e recompensadora que você vai ver. Atuações de elite.",
+    "plataforma": "Star+"
+  }
+]
